@@ -8,6 +8,7 @@ Senior Full-Stack Engineer @DecisionFoundry | Open Source Maintainer ([Django JE
 
 ### Author
 - [fxidian](https://github.com/aksharahegde/fxidian) - Local-first Obsidian plugin powered by libfx and Ollama to chat with, tweak, and brainstorm Markdown notes.
+- [Local Act CI](https://github.com/aksharahegde/local-act-ci) - Run GitHub Actions workflows locally with nektos/act in Docker.
 - [Robot Heads Vue](https://robot-heads-vue.akshara-dt.workers.dev/) - Vue 3 port of robot-heads: animated 3D TV-headed robots with LED faces, drawn on a 2D canvas.
 - [GPU Components](https://gpuc.akshara.dev) - Open-source GPU-accelerated component library for React, in the spirit of shadcn/ui
 - [KickDNA](https://www.kickdna.com) - AI-powered FIFA World Cup personality quiz that matches you to a national team.
